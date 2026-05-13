@@ -6,7 +6,6 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.4-orange?logo=scikitlearn)](https://scikit-learn.org)
 [![XGBoost](https://img.shields.io/badge/XGBoost-2.0-red?logo=xgboost)](https://xgboost.ai)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0-orange?logo=mysql)](https://mysql.com)
-[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)](https://powerbi.microsoft.com)
 [![Status](https://img.shields.io/badge/Status-Complete-brightgreen)]()
 
 ---
@@ -153,12 +152,6 @@ Default rate by tier across 117K+ applicants, loan decision distribution (73.1% 
 
 ---
 
-## 📊 Dashboard
-Power BI dashboard — coming soon. 
-Full analysis and visualizations available in the notebook.
-
----
-
 ## 🛠️ Tech Stack
 
 | Layer | Technology | Purpose |
@@ -168,8 +161,7 @@ Full analysis and visualizations available in the notebook.
 | Imbalance handling | imbalanced-learn · SMOTE | Synthetic oversampling of default class |
 | Visualization | matplotlib · seaborn | Analysis charts and model evaluation plots |
 | Database | MySQL 8.0 · SQLAlchemy | Structured storage with indexed tables |
-| ETL | Python · pymysql | Automated data loading pipeline |
-| Dashboard | Power BI · DAX | Credit risk monitoring dashboard |
+| ETL | Python · pymysql | Automated data loading pipeline
 
 ---
 
@@ -182,8 +174,6 @@ credit-risk-analysis/
 │   └── 01_credit_risk.ipynb          # Full pipeline: EDA, cleaning, ML, scorecard
 ├── scripts/
 │   └── load_to_mysql.py              # ETL: scored applicants → MySQL
-├── dashboard/
-│   └── credit_risk.pbix              # Power BI dashboard
 ├── data/
 │   └── cs-training.csv               # Source dataset (not tracked in git)
 ├── img/                              # Analysis and dashboard screenshots
